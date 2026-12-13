@@ -1,0 +1,71 @@
+*, *::before, *::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background-color: #2a3036;
+	color: #e8eaed;
+	font-family: 'News Cycle', sans-serif;
+	font-size: 1.15em;
+	line-height: 1.6;
+	min-height: 100vh;
+	padding: 3em 1.5em 5em;
+}
+
+main {
+	max-width: 40em;
+	margin: 0 auto;
+}
+
+h1 {
+	font-size: 2.6em;
+	line-height: 1.1;
+	margin-bottom: 0.2em;
+}
+
+h2 {
+	font-size: 1.5em;
+	margin-top: 1.8em;
+	margin-bottom: 0.3em;
+}
+
+p, ul {
+	margin-bottom: 1em;
+}
+
+ul {
+	padding-left: 1.3em;
+}
+
+li {
+	margin-bottom: 0.4em;
+}
+
+.updated {
+	color: #9aa0a6;
+	font-size: 0.9em;
+	margin-bottom: 2.5em;
+}
+
+a {
+	color: #8ab4f8;
+}
+
+code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+	font-size: 0.85em;
+	background: rgba(255, 255, 255, 0.08);
+	padding: 0.1em 0.35em;
+	border-radius: 3px;
+	overflow-wrap: anywhere;
+}
+
+footer {
+	margin-top: 3em;
+	padding-top: 1.5em;
+	border-top: 1px solid rgba(255, 255, 255, 0.15);
+	font-size: 0.9em;
+	color: #9aa0a6;
+}

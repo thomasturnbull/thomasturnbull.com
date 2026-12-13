@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex, nofollow">
+	<title>Privacy Policy &mdash; Home Assistant (personal instance)</title>
+	<link rel="icon" type="image/svg+xml" href="favicon.svg">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css?family=News+Cycle" rel="stylesheet">
+	<link rel="stylesheet" href="policy.css">
+</head>
+<body>
+<main>
+	<h1>Privacy Policy</h1>
+	<p class="updated">Home Assistant &mdash; personal instance. Last updated December 13, 2026.</p>
+
+	<h2>What this covers</h2>
+	<p>This policy covers a private <a href="https://www.home-assistant.io/">Home Assistant</a> home-automation
+	instance operated by Thomas Turnbull on his own home network, and the Google API
+	access it requests. It is a single-user application. It is not offered to, sold to,
+	or installed by anyone else, and there is no sign-up.</p>
+	<p>This policy does not cover the rest of this website.</p>
+
+	<h2>What is accessed</h2>
+	<p>When the operator authorizes the application against his own Google Account, it
+	requests these scopes:</p>
+	<ul>
+		<li><code>https://www.googleapis.com/auth/tasks</code> &mdash; to read task lists
+		and to create and update tasks on them.</li>
+		<li><code>https://www.googleapis.com/auth/userinfo.profile</code> &mdash; requested
+		by the Home Assistant platform to identify the authorizing account. No use is made
+		of it beyond that.</li>
+	</ul>
+	<p>No other Google service is accessed. The application does not read mail, contacts,
+	files, photos, or location history.</p>
+
+	<h2>What it is used for</h2>
+	<p>One purpose: creating and updating tasks on the operator's own Google Tasks lists in
+	response to events in his own home &mdash; for example, adding a reminder to clear the
+	gutters when heavy rain is forecast.</p>
+
+	<h2>Where data goes</h2>
+	<ul>
+		<li>The OAuth access and refresh tokens are stored on the operator's own hardware,
+		on his home network, and are used only to call the Google Tasks API.</li>
+		<li>Task titles, due dates, and completion status retrieved from the API are held in
+		that instance's own state and local database so the automations can act on them.</li>
+		<li>Nothing is transmitted to any third party, any hosted service, or any server
+		other than Google's own API endpoints.</li>
+		<li>There are no analytics, no advertising, no profiling, and no tracking of any kind
+		in the application.</li>
+		<li>Google user data is never used to develop, improve, or train generalized
+		artificial intelligence or machine learning models.</li>
+	</ul>
+
+	<h2>Sharing and disclosure</h2>
+	<p>Data obtained through these scopes is not shared, sold, rented, or disclosed to
+	anyone. There are no other users of this application to share it with.</p>
+
+	<h2>Retention and deletion</h2>
+	<p>Task data is retained only while it is present in the operator's Google Tasks lists
+	and the local database's normal retention window. Revoking access removes the stored
+	tokens' usefulness immediately; deleting the integration from the Home Assistant
+	instance deletes the stored tokens.</p>
+
+	<h2>Revoking access</h2>
+	<p>Access can be withdrawn at any time from
+	<a href="https://myaccount.google.com/permissions">Google Account &rarr; Third-party apps
+	&amp; services</a>. No further API calls are possible after that.</p>
+
+	<h2>Limited Use</h2>
+	<p>This application's use and transfer of information received from Google APIs adheres
+	to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google
+	API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+	<h2>Contact</h2>
+	<p>Questions about this policy can be directed to the author via <a href="https://github.com/thomasturnbull">github.com/thomasturnbull</a>. The support address shown on the Google consent screen during authorization is the authoritative contact for access or data questions.</p>
+
+	<footer>
+		<p><a href="/">thomasturnbull.com</a> &middot; <a href="/terms.html">Terms of Service</a></p>
+	</footer>
+</main>
+</body>
+</html>
